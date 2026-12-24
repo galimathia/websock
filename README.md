@@ -1,2 +1,18 @@
 # websock
-A site for sharing the socks you bought! Made for my 2026 new year fair.
+
+Минимальная база статического сайта для изучения HTML, CSS и JavaScript.
+
+## Структура
+
+- `index.html` — базовая HTML-разметка.
+- `assets/css/styles.css` — простые CSS-селекторы, переменная и медиазапрос.
+- `assets/js/app.js` — переменная, функция и вызов функции.
+
+## Запуск
+
+Достаточно открыть `index.html` в браузере.
+
+Чтобы увидеть сообщение JavaScript, откройте консоль разработчика:
+
+- Chrome / Edge: `F12` → вкладка `Console`.
+- Firefox: `F12` → вкладка `Консоль`.

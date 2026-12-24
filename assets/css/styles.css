@@ -1,0 +1,32 @@
+/* CSS-переменная: её можно переиспользовать в других правилах */
+:root {
+  --page-color: #f4f1e8;
+  --text-color: #171713;
+}
+
+/* Селектор элемента */
+body {
+  margin: 0;
+  background-color: var(--page-color);
+  color: var(--text-color);
+  font-family: Arial, sans-serif;
+}
+
+/* Селектор класса */
+.page {
+  max-width: 48rem;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* Селектор тега внутри класса */
+.page h1 {
+  margin-bottom: 0.5rem;
+}
+
+/* Медиазапрос: стили для экранов шириной до 600 пикселей */
+@media (max-width: 600px) {
+  .page {
+    padding: 1rem;
+  }
+}
