@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title">
+  <title id="title">Синий плейсхолдер</title>
+  <rect width="800" height="500" fill="#dbeafe"/>
+  <circle cx="400" cy="220" r="92" fill="#2563eb"/>
+  <text x="400" y="365" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" fill="#1e3a8a">Фотография 1</text>
+</svg>

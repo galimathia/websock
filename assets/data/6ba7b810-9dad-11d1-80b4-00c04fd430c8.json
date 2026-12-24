@@ -1,0 +1,18 @@
+{
+  "title": "Вторая демонстрационная коллекция",
+  "description": "Другой UUID загружает другой JSON-файл и показывает другое название, текст и набор изображений.",
+  "images": [
+    {
+      "src": "./assets/images/placeholder-orange.svg",
+      "alt": "Оранжевый графический плейсхолдер"
+    },
+    {
+      "src": "./assets/images/placeholder-purple.svg",
+      "alt": "Фиолетовый графический плейсхолдер"
+    },
+    {
+      "src": "./assets/images/placeholder-gray.svg",
+      "alt": "Серый графический плейсхолдер"
+    }
+  ]
+}

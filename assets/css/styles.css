@@ -1,10 +1,10 @@
-/* CSS-переменная: её можно переиспользовать в других правилах */
 :root {
   --page-color: #f4f1e8;
   --text-color: #171713;
+  --accent-color: #6a4c93;
+  --error-color: #b42318;
 }
 
-/* Селектор элемента */
 body {
   margin: 0;
   background-color: var(--page-color);
@@ -12,19 +12,44 @@ body {
   font-family: Arial, sans-serif;
 }
 
-/* Селектор класса */
 .page {
   max-width: 48rem;
   margin: 0 auto;
   padding: 2rem;
 }
 
-/* Селектор тега внутри класса */
 .page h1 {
   margin-bottom: 0.5rem;
 }
 
-/* Медиазапрос: стили для экранов шириной до 600 пикселей */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.75rem;
+}
+
+.error {
+  color: var(--error-color);
+}
+
+.demo-links {
+  margin-top: 2rem;
+}
+
+.demo-links a {
+  display: block;
+  margin-top: 0.75rem;
+  color: var(--accent-color);
+}
+
 @media (max-width: 600px) {
   .page {
     padding: 1rem;

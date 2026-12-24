@@ -5,16 +5,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Websock</title>
 
-    <!-- Подключение CSS-файла -->
     <link rel="stylesheet" href="./assets/css/styles.css">
-
-    <!-- defer означает, что JavaScript загрузится после HTML -->
     <script src="./assets/js/app.js" defer></script>
   </head>
   <body>
     <main class="page">
-      <h1>Websock</h1>
-      <p>Это базовая структура сайта.</p>
+      <h1 id="content-title">Загрузка контента...</h1>
+      <p id="content-description" aria-live="polite"></p>
+      <div id="content-gallery" class="gallery"></div>
+      <p id="content-error" class="error" role="alert"></p>
+
+      <section id="demo-links" class="demo-links" hidden>
+        <h2>Примеры QR-ссылок</h2>
+        <a href="?id=550e8400-e29b-41d4-a716-446655440000">Первый пример</a>
+        <a href="?id=6ba7b810-9dad-11d1-80b4-00c04fd430c8">Второй пример</a>
+      </section>
     </main>
   </body>
 </html>

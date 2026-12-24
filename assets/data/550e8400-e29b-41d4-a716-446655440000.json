@@ -1,0 +1,14 @@
+{
+  "title": "Первая демонстрационная коллекция",
+  "description": "Этот текст и фотографии загружены из JSON-файла, который соответствует UUID из ссылки.",
+  "images": [
+    {
+      "src": "./assets/images/placeholder-blue.svg",
+      "alt": "Синий графический плейсхолдер"
+    },
+    {
+      "src": "./assets/images/placeholder-green.svg",
+      "alt": "Зеленый графический плейсхолдер"
+    }
+  ]
+}
