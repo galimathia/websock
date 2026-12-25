@@ -69,7 +69,7 @@ body {
 
 .marquee-row {
   width: 100%;
-  overflow: hidden;
+  overflow: visible;
 }
 
 .marquee-track {
@@ -105,6 +105,10 @@ body {
   background: rgba(255, 255, 255, 0.9);
   color: var(--error-color);
   text-align: center;
+}
+
+.error:empty {
+  display: none;
 }
 
 .share-button {
@@ -154,6 +158,7 @@ body {
   z-index: 10;
   left: 50%;
   bottom: calc(max(1rem, env(safe-area-inset-bottom)) + 4rem);
+  width: max-content;
   max-width: calc(100vw - 2rem);
   margin: 0;
   padding: 0.65rem 0.9rem;
@@ -161,7 +166,9 @@ body {
   background: rgba(0, 0, 0, 0.72);
   color: #ffffff;
   font-size: 0.875rem;
+  font-weight: 700;
   opacity: 0;
+  display: none;
   pointer-events: none;
   transform: translateX(-50%);
   transition: opacity 180ms ease;
@@ -169,6 +176,7 @@ body {
 }
 
 .share-status[data-visible="true"] {
+  display: block;
   opacity: 1;
 }
 
@@ -201,13 +209,13 @@ body {
     transform: translateX(0);
   }
   to {
-    transform: translateX(-33.333333%);
+    transform: translateX(-20%);
   }
 }
 
 @keyframes marquee-right {
   from {
-    transform: translateX(-33.333333%);
+    transform: translateX(-20%);
   }
   to {
     transform: translateX(0);

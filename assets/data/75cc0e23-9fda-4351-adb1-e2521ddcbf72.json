@@ -6,17 +6,17 @@
       "direction": "left",
       "duration": 28,
       "images": [
-        { "src": "./assets/images/cacti1.svg", "alt": "cacti1" },
-        { "src": "./assets/images/cacti2.svg", "alt": "cacti2" },
-        { "src": "./assets/images/cacti3.svg", "alt": "cacti3" }
+        { "src": "./assets/images/cacti1.webp", "alt": "cacti1" },
+        { "src": "./assets/images/cacti2.webp", "alt": "cacti2" },
+        { "src": "./assets/images/cacti3.webp", "alt": "cacti3" }
       ]
     },
     {
       "direction": "right",
       "duration": 34,
       "images": [
-        { "src": "./assets/images/cacti4.svg", "alt": "cacti4" },
-        { "src": "./assets/images/cacti5.svg", "alt": "cacti5" }
+        { "src": "./assets/images/cacti4.webp", "alt": "cacti4" },
+        { "src": "./assets/images/cacti5.webp", "alt": "cacti5" }
       ]
     }
   ]

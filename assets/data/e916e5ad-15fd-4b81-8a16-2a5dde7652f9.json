@@ -6,24 +6,24 @@
       "direction": "left",
       "duration": 28,
       "images": [
-        { "src": "./assets/images/burnt1.svg", "alt": "burnt1" },
-        { "src": "./assets/images/burnt2.svg", "alt": "burnt2" }
+        { "src": "./assets/images/burnt1.webp", "alt": "burnt1" },
+        { "src": "./assets/images/burnt2.webp", "alt": "burnt2" }
       ]
     },
     {
       "direction": "right",
       "duration": 34,
       "images": [
-        { "src": "./assets/images/burnt3.svg", "alt": "burnt3" },
-        { "src": "./assets/images/burnt4.svg", "alt": "burnt4" },
-        { "src": "./assets/images/burnt5.svg", "alt": "burnt5" }
+        { "src": "./assets/images/burnt3.webp", "alt": "burnt3" },
+        { "src": "./assets/images/burnt4.webp", "alt": "burnt4" },
+        { "src": "./assets/images/burnt5.webp", "alt": "burnt5" }
       ]
     },
     {
       "direction": "left",
       "duration": 18,
       "images": [
-        { "src": "./assets/images/burnt6.svg", "alt": "burnt6" }
+        { "src": "./assets/images/burnt6.webp", "alt": "burnt6" }
       ]
     }
   ]

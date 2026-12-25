@@ -6,15 +6,15 @@
       "direction": "left",
       "duration": 28,
       "images": [
-        { "src": "./assets/images/strange1.svg", "alt": "strange1" },
-        { "src": "./assets/images/strange2.svg", "alt": "strange2" }
+        { "src": "./assets/images/strange1.webp", "alt": "strange1" },
+        { "src": "./assets/images/strange2.webp", "alt": "strange2" }
       ]
     },
     {
       "direction": "right",
       "duration": 34,
       "images": [
-        { "src": "./assets/images/strange3.svg", "alt": "strange3" }
+        { "src": "./assets/images/strange3.webp", "alt": "strange3" }
       ]
     }
   ]

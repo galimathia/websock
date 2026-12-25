@@ -6,16 +6,16 @@
       "direction": "left",
       "duration": 28,
       "images": [
-        { "src": "./assets/images/motley1.svg", "alt": "motley1" },
-        { "src": "./assets/images/motley2.svg", "alt": "motley2" }
+        { "src": "./assets/images/motley1.webp", "alt": "motley1" },
+        { "src": "./assets/images/motley2.webp", "alt": "motley2" }
       ]
     },
     {
       "direction": "right",
       "duration": 34,
       "images": [
-        { "src": "./assets/images/motley3.svg", "alt": "motley3" },
-        { "src": "./assets/images/motley4.svg", "alt": "motley4" }
+        { "src": "./assets/images/motley3.webp", "alt": "motley3" },
+        { "src": "./assets/images/motley4.webp", "alt": "motley4" }
       ]
     }
   ]

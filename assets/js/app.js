@@ -31,6 +31,8 @@ function createMarqueeRow(row, index) {
   const firstGroup = document.createElement("div");
   const secondGroup = document.createElement("div");
   const thirdGroup = document.createElement("div");
+  const fourthGroup = document.createElement("div");
+  const fifthGroup = document.createElement("div");
 
   rowElement.className = "marquee-row";
   rowElement.dataset.direction = row.direction;
@@ -41,26 +43,32 @@ function createMarqueeRow(row, index) {
   firstGroup.className = "marquee-group";
   secondGroup.className = "marquee-group";
   thirdGroup.className = "marquee-group";
+  fourthGroup.className = "marquee-group";
+  fifthGroup.className = "marquee-group";
   secondGroup.setAttribute("aria-hidden", "true");
   thirdGroup.setAttribute("aria-hidden", "true");
+  fourthGroup.setAttribute("aria-hidden", "true");
+  fifthGroup.setAttribute("aria-hidden", "true");
 
   row.images.forEach((item) => {
     firstGroup.append(createImage(item));
   });
 
-  row.images.forEach((item) => {
-    const duplicate = createImage(item);
-    duplicate.alt = "";
-    secondGroup.append(duplicate);
+  [secondGroup, thirdGroup, fourthGroup, fifthGroup].forEach((group) => {
+    row.images.forEach((item) => {
+      const duplicate = createImage(item);
+      duplicate.alt = "";
+      group.append(duplicate);
+    });
   });
 
-  row.images.forEach((item) => {
-    const duplicate = createImage(item);
-    duplicate.alt = "";
-    thirdGroup.append(duplicate);
-  });
-
-  trackElement.append(firstGroup, secondGroup, thirdGroup);
+  trackElement.append(
+    firstGroup,
+    secondGroup,
+    thirdGroup,
+    fourthGroup,
+    fifthGroup,
+  );
   rowElement.append(trackElement);
   return rowElement;
 }

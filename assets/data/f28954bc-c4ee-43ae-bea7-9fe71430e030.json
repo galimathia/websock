@@ -6,23 +6,23 @@
       "direction": "left",
       "duration": 28,
       "images": [
-        { "src": "./assets/images/sakura1.svg", "alt": "sakura1" },
-        { "src": "./assets/images/sakura2.svg", "alt": "sakura2" }
+        { "src": "./assets/images/sakura1.webp", "alt": "sakura1" },
+        { "src": "./assets/images/sakura2.webp", "alt": "sakura2" }
       ]
     },
     {
       "direction": "right",
       "duration": 34,
       "images": [
-        { "src": "./assets/images/sakura3.svg", "alt": "sakura3" },
-        { "src": "./assets/images/sakura4.svg", "alt": "sakura4" }
+        { "src": "./assets/images/sakura3.webp", "alt": "sakura3" },
+        { "src": "./assets/images/sakura4.webp", "alt": "sakura4" }
       ]
     },
     {
       "direction": "left",
       "duration": 18,
       "images": [
-        { "src": "./assets/images/sakura5.svg", "alt": "sakura5" }
+        { "src": "./assets/images/sakura5.webp", "alt": "sakura5" }
       ]
     }
   ]
