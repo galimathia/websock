@@ -99,6 +99,85 @@ body {
   text-align: center;
 }
 
+.share-button {
+  position: fixed;
+  z-index: 10;
+  left: 50%;
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.25rem;
+  height: 3.25rem;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.96);
+  color: #171713;
+  font: inherit;
+  font-weight: 700;
+  box-shadow: 0 0.5rem 2.5rem rgba(0, 0, 0, 0.28);
+  cursor: pointer;
+  transform: translateX(-50%);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.share-button.is-attention {
+  animation: share-pulse 1.35s ease-in-out infinite;
+}
+
+.share-button svg {
+  width: 1.35rem;
+  height: 1.35rem;
+  fill: currentColor;
+}
+
+.share-button:active {
+  transform: translateX(-50%) scale(0.97);
+}
+
+.share-button:focus-visible {
+  outline: 0.2rem solid #ffffff;
+  outline-offset: 0.2rem;
+}
+
+.share-status {
+  position: fixed;
+  z-index: 10;
+  left: 50%;
+  bottom: calc(max(1rem, env(safe-area-inset-bottom)) + 4rem);
+  max-width: calc(100vw - 2rem);
+  margin: 0;
+  padding: 0.65rem 0.9rem;
+  border-radius: 0.75rem;
+  background: rgba(0, 0, 0, 0.72);
+  color: #ffffff;
+  font-size: 0.875rem;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateX(-50%);
+  transition: opacity 180ms ease;
+  white-space: nowrap;
+}
+
+.share-status[data-visible="true"] {
+  opacity: 1;
+}
+
+@keyframes share-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0.5rem 2.5rem rgba(0, 0, 0, 0.28);
+    opacity: 1;
+  }
+  50% {
+    box-shadow:
+      0 0.5rem 2.5rem rgba(0, 0, 0, 0.28),
+      0 0 0 0.65rem rgba(255, 255, 255, 0.42);
+    opacity: 0.72;
+  }
+}
+
 @keyframes gradient-shift {
   0%,
   100% {
@@ -129,7 +208,8 @@ body {
 
 @media (prefers-reduced-motion: reduce) {
   body,
-  .marquee-track {
+  .marquee-track,
+  .share-button.is-attention {
     animation: none;
   }
 }
