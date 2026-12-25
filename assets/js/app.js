@@ -5,8 +5,11 @@ const titleElement = document.querySelector("#content-title");
 const descriptionElement = document.querySelector("#content-description");
 const galleryElement = document.querySelector("#content-gallery");
 const errorElement = document.querySelector("#content-error");
+const shareButton = document.querySelector("#share-button");
+const shareStatus = document.querySelector("#share-status");
 const README_URL =
   "https://github.com/galimathia/websock/blob/main/README.md";
+const SHARE_CLICKED_KEY = "websock-share-button-clicked";
 
 function showError(message) {
   titleElement.textContent = "Контент недоступен";
@@ -67,6 +70,80 @@ function createMarqueeRow(row, index) {
 function applyGradient(colors) {
   const gradient = `linear-gradient(135deg, ${colors.join(", ")})`;
   document.body.style.setProperty("--gradient", gradient);
+}
+
+let shareStatusTimer;
+
+function markShareButtonClicked() {
+  shareButton.classList.remove("is-attention");
+
+  try {
+    window.localStorage.setItem(SHARE_CLICKED_KEY, "true");
+  } catch (error) {
+    console.warn("Не удалось сохранить состояние кнопки поделиться.", error);
+  }
+}
+
+function initializeShareButton() {
+  try {
+    if (window.localStorage.getItem(SHARE_CLICKED_KEY) !== "true") {
+      shareButton.classList.add("is-attention");
+    }
+  } catch (error) {
+    console.warn("Не удалось прочитать состояние кнопки поделиться.", error);
+    shareButton.classList.add("is-attention");
+  }
+}
+
+function showShareStatus(message) {
+  window.clearTimeout(shareStatusTimer);
+  shareStatus.textContent = message;
+  shareStatus.dataset.visible = "true";
+  shareStatusTimer = window.setTimeout(() => {
+    shareStatus.dataset.visible = "false";
+  }, 2600);
+}
+
+async function copyShareUrl() {
+  if (!navigator.clipboard?.writeText) {
+    showShareStatus("Скопировать ссылку не удалось");
+    return;
+  }
+
+  try {
+    await navigator.clipboard.writeText(window.location.href);
+    showShareStatus("Ссылка скопирована");
+  } catch (error) {
+    console.error(error);
+    showShareStatus("Скопировать ссылку не удалось");
+  }
+}
+
+async function shareCurrentGallery() {
+  markShareButtonClicked();
+
+  const shareData = {
+    title: titleElement.textContent,
+    text: descriptionElement.textContent,
+    url: window.location.href,
+  };
+
+  if (navigator.share) {
+    try {
+      await navigator.share(shareData);
+      return;
+    } catch (error) {
+      if (error.name === "AbortError") {
+        return;
+      }
+
+      console.error(error);
+      showShareStatus("Не удалось открыть меню отправки");
+      return;
+    }
+  }
+
+  await copyShareUrl();
 }
 
 function renderContent(content) {
@@ -134,3 +211,5 @@ async function loadContent() {
 }
 
 loadContent();
+initializeShareButton();
+shareButton.addEventListener("click", shareCurrentGallery);
