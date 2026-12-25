@@ -12,35 +12,35 @@
 Ссылка на галерею содержит UUID в параметре `id`:
 
 ```text
-https://galimathia.github.io/websock/?id=550e8400-e29b-41d4-a716-446655440000
+https://galimathia.github.io/websock/?id=9e928790-0f2f-40c1-91fd-f4876def007a
 ```
 
 ## Структура JSON
 
-Для UUID `123a4567-b89c-11a1-a111-012345678911` сайт загружает файл:
+Для UUID `9e928790-0f2f-40c1-91fd-f4876def007a` сайт загружает файл:
 
 ```text
-assets/data/123a4567-b89c-11a1-a111-012345678911.json
+assets/data/9e928790-0f2f-40c1-91fd-f4876def007a.json
 ```
 
 Пример структуры:
 
 ```json
 {
-  "title": "Название галереи",
-  "colors": ["#16213e", "#0f3460", "#e94560", "#f7b267"],
+  "title": "Заголовок",
+  "colors": ["#ffffff", "#ffffff"],
   "rows": [
     {
       "direction": "left",
       "duration": 28,
       "images": [
         {
-          "src": "./assets/images/photo-1.svg",
-          "alt": "Описание фотографии"
+          "src": "./assets/images/photo1.png",
+          "alt": "Фото 1"
         },
         {
-          "src": "./assets/images/photo-2.svg",
-          "alt": "Описание второй фотографии"
+          "src": "./assets/images/photo2.png",
+          "alt": "Фото 2"
         }
       ]
     },
@@ -49,8 +49,8 @@ assets/data/123a4567-b89c-11a1-a111-012345678911.json
       "duration": 34,
       "images": [
         {
-          "src": "./assets/images/photo-3.svg",
-          "alt": "Описание третьей фотографии"
+          "src": "./assets/images/photo3.png",
+          "alt": "Фото 3"
         }
       ]
     }

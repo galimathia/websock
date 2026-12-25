@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title">
-  <title id="title">Фиолетовый плейсхолдер</title>
-  <rect width="800" height="500" fill="#f3e8ff"/>
-  <polygon points="400,105 520,385 280,385" fill="#9333ea"/>
-  <text x="400" y="430" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" fill="#6b21a8">Фотография 4</text>
-</svg>

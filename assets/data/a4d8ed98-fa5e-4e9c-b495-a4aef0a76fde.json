@@ -1,0 +1,21 @@
+{
+  "title": "Окись",
+  "colors": ["#001017", "#315d5c", "#5a4b2b"],
+  "rows": [
+    {
+      "direction": "left",
+      "duration": 28,
+      "images": [
+        { "src": "./assets/images/oxide1.svg", "alt": "oxide1" },
+        { "src": "./assets/images/oxide2.svg", "alt": "oxide2" }
+      ]
+    },
+    {
+      "direction": "right",
+      "duration": 34,
+      "images": [
+        { "src": "./assets/images/oxide3.svg", "alt": "oxide3" }
+      ]
+    }
+  ]
+}

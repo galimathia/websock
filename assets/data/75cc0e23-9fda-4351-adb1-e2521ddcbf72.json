@@ -1,0 +1,23 @@
+{
+  "title": "Кактус",
+  "colors": ["#ffa4dc", "#405342"],
+  "rows": [
+    {
+      "direction": "left",
+      "duration": 28,
+      "images": [
+        { "src": "./assets/images/cacti1.svg", "alt": "cacti1" },
+        { "src": "./assets/images/cacti2.svg", "alt": "cacti2" },
+        { "src": "./assets/images/cacti3.svg", "alt": "cacti3" }
+      ]
+    },
+    {
+      "direction": "right",
+      "duration": 34,
+      "images": [
+        { "src": "./assets/images/cacti4.svg", "alt": "cacti4" },
+        { "src": "./assets/images/cacti5.svg", "alt": "cacti5" }
+      ]
+    }
+  ]
+}

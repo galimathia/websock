@@ -1,0 +1,22 @@
+{
+  "title": "Пестро",
+  "colors": ["#fffa92", "#ff6ac6", "#94c693"],
+  "rows": [
+    {
+      "direction": "left",
+      "duration": 28,
+      "images": [
+        { "src": "./assets/images/motley1.svg", "alt": "motley1" },
+        { "src": "./assets/images/motley2.svg", "alt": "motley2" }
+      ]
+    },
+    {
+      "direction": "right",
+      "duration": 34,
+      "images": [
+        { "src": "./assets/images/motley3.svg", "alt": "motley3" },
+        { "src": "./assets/images/motley4.svg", "alt": "motley4" }
+      ]
+    }
+  ]
+}

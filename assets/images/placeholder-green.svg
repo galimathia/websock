@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title">
-  <title id="title">Зеленый плейсхолдер</title>
-  <rect width="800" height="500" fill="#dcfce7"/>
-  <path d="M400 118 530 385H270Z" fill="#16a34a"/>
-  <text x="400" y="430" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" fill="#166534">Фотография 2</text>
-</svg>

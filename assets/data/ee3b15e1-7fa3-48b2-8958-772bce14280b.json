@@ -1,0 +1,23 @@
+{
+  "title": "Море",
+  "colors": ["#7fabf8", "#28918c"],
+  "rows": [
+    {
+      "direction": "left",
+      "duration": 28,
+      "images": [
+        { "src": "./assets/images/sea1.svg", "alt": "sea1" },
+        { "src": "./assets/images/sea2.svg", "alt": "sea2" },
+        { "src": "./assets/images/sea3.svg", "alt": "sea3" }
+      ]
+    },
+    {
+      "direction": "right",
+      "duration": 34,
+      "images": [
+        { "src": "./assets/images/sea4.svg", "alt": "sea4" },
+        { "src": "./assets/images/sea5.svg", "alt": "sea5" }
+      ]
+    }
+  ]
+}

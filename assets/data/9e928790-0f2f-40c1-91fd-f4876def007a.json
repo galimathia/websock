@@ -1,0 +1,22 @@
+{
+  "title": "Небо",
+  "colors": ["#a3e5ff", "#ffffff"],
+  "rows": [
+    {
+      "direction": "left",
+      "duration": 28,
+      "images": [
+        { "src": "./assets/images/sky1.svg", "alt": "sky1" },
+        { "src": "./assets/images/sky2.svg", "alt": "sky2" }
+      ]
+    },
+    {
+      "direction": "right",
+      "duration": 34,
+      "images": [
+        { "src": "./assets/images/sky3.svg", "alt": "sky3" },
+        { "src": "./assets/images/sky4.svg", "alt": "sky4" }
+      ]
+    }
+  ]
+}

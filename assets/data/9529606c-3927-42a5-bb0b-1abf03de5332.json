@@ -1,0 +1,22 @@
+{
+  "title": "Ржавчина",
+  "colors": ["#655639", "#a6f2ff"],
+  "rows": [
+    {
+      "direction": "left",
+      "duration": 28,
+      "images": [
+        { "src": "./assets/images/rust1.svg", "alt": "rust1" },
+        { "src": "./assets/images/rust2.svg", "alt": "rust2" }
+      ]
+    },
+    {
+      "direction": "right",
+      "duration": 34,
+      "images": [
+        { "src": "./assets/images/rust3.svg", "alt": "rust3" },
+        { "src": "./assets/images/rust4.svg", "alt": "rust4" }
+      ]
+    }
+  ]
+}
