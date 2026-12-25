@@ -1,18 +1,49 @@
 {
   "title": "Вторая демонстрационная коллекция",
   "description": "Другой UUID загружает другой JSON-файл и показывает другое название, текст и набор изображений.",
-  "images": [
+  "colors": ["#240046", "#5a189a", "#c77dff", "#ff9e00"],
+  "rows": [
     {
-      "src": "./assets/images/placeholder-orange.svg",
-      "alt": "Оранжевый графический плейсхолдер"
+      "direction": "left",
+      "duration": 26,
+      "images": [
+        {
+          "src": "./assets/images/placeholder-orange.svg",
+          "alt": "Оранжевый графический плейсхолдер"
+        },
+        {
+          "src": "./assets/images/placeholder-purple.svg",
+          "alt": "Фиолетовый графический плейсхолдер"
+        }
+      ]
     },
     {
-      "src": "./assets/images/placeholder-purple.svg",
-      "alt": "Фиолетовый графический плейсхолдер"
+      "direction": "right",
+      "duration": 32,
+      "images": [
+        {
+          "src": "./assets/images/placeholder-gray.svg",
+          "alt": "Серый графический плейсхолдер"
+        },
+        {
+          "src": "./assets/images/placeholder-orange.svg",
+          "alt": "Оранжевый графический плейсхолдер"
+        }
+      ]
     },
     {
-      "src": "./assets/images/placeholder-gray.svg",
-      "alt": "Серый графический плейсхолдер"
+      "direction": "left",
+      "duration": 38,
+      "images": [
+        {
+          "src": "./assets/images/placeholder-purple.svg",
+          "alt": "Фиолетовый графический плейсхолдер"
+        },
+        {
+          "src": "./assets/images/placeholder-gray.svg",
+          "alt": "Серый графический плейсхолдер"
+        }
+      ]
     }
   ]
 }

@@ -3,23 +3,21 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Websock</title>
+    <title>Носочная Галерея</title>
 
     <link rel="stylesheet" href="./assets/css/styles.css">
     <script src="./assets/js/app.js" defer></script>
   </head>
   <body>
     <main class="page">
-      <h1 id="content-title">Загрузка контента...</h1>
-      <p id="content-description" aria-live="polite"></p>
-      <div id="content-gallery" class="gallery"></div>
-      <p id="content-error" class="error" role="alert"></p>
+      <header class="page__header">
+        <p class="page__eyebrow">неПара</p>
+        <h1 id="content-title">Один момент...</h1>
+        <p id="content-description" aria-live="polite"></p>
+      </header>
 
-      <section id="demo-links" class="demo-links" hidden>
-        <h2>Примеры QR-ссылок</h2>
-        <a href="?id=550e8400-e29b-41d4-a716-446655440000">Первый пример</a>
-        <a href="?id=6ba7b810-9dad-11d1-80b4-00c04fd430c8">Второй пример</a>
-      </section>
+      <div id="content-gallery" class="gallery" aria-live="polite"></div>
+      <p id="content-error" class="error" role="alert"></p>
     </main>
   </body>
 </html>
