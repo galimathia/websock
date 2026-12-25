@@ -4,6 +4,10 @@
   --error-color: #b42318;
 }
 
+html {
+  overflow-x: clip;
+}
+
 body {
   margin: 0;
   min-height: 100vh;
@@ -20,9 +24,12 @@ body {
   min-height: 100vh;
   padding: 0;
   box-sizing: border-box;
+  overflow-x: clip;
 }
 
 .page__header {
+  position: relative;
+  z-index: 2;
   max-width: 48rem;
   margin: 0 auto;
   padding: clamp(1.25rem, 4vw, 3.5rem);
@@ -44,19 +51,20 @@ body {
   font-size: clamp(2rem, 7vw, 4.75rem);
   line-height: 1;
   overflow-wrap: anywhere;
-}
-
-.page__header p:last-child {
-  max-width: 38rem;
-  margin: 1rem auto 0;
-  color: var(--muted-color);
-  line-height: 1.55;
+  color: transparent;
+  -webkit-text-stroke: 0.09em #ffffff;
+  paint-order: stroke fill;
+  mix-blend-mode: difference;
 }
 
 .gallery {
   display: grid;
-  width: 100%;
+  width: 140%;
+  margin-left: -20%;
+  margin-top: clamp(3.75rem, 7vw, 5rem);
   gap: clamp(0.75rem, 2vw, 1.5rem);
+  transform: rotate(20deg);
+  transform-origin: center;
 }
 
 .marquee-row {

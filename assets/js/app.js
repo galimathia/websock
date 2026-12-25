@@ -2,7 +2,6 @@ const UUID_PATTERN =
   /^[0-9a-f]{8}-[0-9a-f]{4}-[1-5][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
 
 const titleElement = document.querySelector("#content-title");
-const descriptionElement = document.querySelector("#content-description");
 const galleryElement = document.querySelector("#content-gallery");
 const errorElement = document.querySelector("#content-error");
 const shareButton = document.querySelector("#share-button");
@@ -13,7 +12,6 @@ const SHARE_CLICKED_KEY = "websock-share-button-clicked";
 
 function showError(message) {
   titleElement.textContent = "Контент недоступен";
-  descriptionElement.textContent = "";
   galleryElement.replaceChildren();
   errorElement.textContent = message;
 }
@@ -124,7 +122,6 @@ async function shareCurrentGallery() {
 
   const shareData = {
     title: titleElement.textContent,
-    text: descriptionElement.textContent,
     url: window.location.href,
   };
 
@@ -148,7 +145,6 @@ async function shareCurrentGallery() {
 
 function renderContent(content) {
   titleElement.textContent = content.title;
-  descriptionElement.textContent = content.description;
   galleryElement.replaceChildren();
   applyGradient(content.colors);
 
