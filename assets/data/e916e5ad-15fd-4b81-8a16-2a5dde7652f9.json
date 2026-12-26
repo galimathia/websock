@@ -6,7 +6,6 @@
       "direction": "left",
       "duration": 28,
       "images": [
-        { "src": "./assets/images/burnt1.webp", "alt": "burnt1" },
         { "src": "./assets/images/burnt2.webp", "alt": "burnt2" }
       ]
     },

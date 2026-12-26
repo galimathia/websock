@@ -7,7 +7,6 @@
       "duration": 28,
       "images": [
         { "src": "./assets/images/cacti1.webp", "alt": "cacti1" },
-        { "src": "./assets/images/cacti2.webp", "alt": "cacti2" },
         { "src": "./assets/images/cacti3.webp", "alt": "cacti3" }
       ]
     },
